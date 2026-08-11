@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion program</title>
+    <link rel="stylesheet" href="temp.css">
+</head>
+<body>
+    <form>
+        <h1>Temperature Conversion</h1>
+        <input type="number" id="boxId" value=" "><br>
+        
+  <br>
+        <input type="radio" id="toFahrenheit" name="unit">
+        <label for="toFahrenhiet">Celsius - Fahrenheit</label> <br>
+
+        <input type="radio" id="toCelsius" name="unit">
+        <label for="toCelsius">Fahrenheit - Celsius</label> <br>
+
+        <br><button type="button" id="convertBtn" onclick="convert()">Convert</button>
+        <p id="result">Select a unit</p>
+    </form>
+
+
+    <script src="temp.js"></script>
+</body>
+</html>

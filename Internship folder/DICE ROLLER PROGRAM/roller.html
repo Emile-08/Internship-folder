@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A dice roller program</title>
+    <link rel="stylesheet" href="roler.css">
+</head>
+<body>
+   <center>
+    <div class="container">
+        <h1>Dice Roller</h1>
+        <label>Number of Dice:</label>
+        <input type="number" id="inputid" value="1" min="1" max="6">
+        
+        <button onclick= "rollDice()" ><i>Roll dice</i></button>
+        
+        <div id="diceResult"></div>
+        <div id="diceImage"></div>
+    </div>
+   </center> 
+    <script src="roler.js"></script>
+</body>
+</html>

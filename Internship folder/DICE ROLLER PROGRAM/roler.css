@@ -1,0 +1,59 @@
+*{
+    padding: 0rem;
+    margin: 0rem;
+    background-color: hsla(261, 47%, 64%, 0.484);
+}
+#container{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+label{
+    font-size: 2rem;
+    font-weight: bold;
+}
+button{
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: hsl(115, 100%, 50%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(115, 100%, 20%);
+    color: darkseagreen;
+}
+button:active{ /*this is the active state of the button when it is clicked */
+    background-color: hsl(115, 100%, 30%);
+    color: darkseagreen;   
+}
+input{
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid hsla(117, 90%, 4%, 0.776);
+    border-radius: 10px;
+}
+#diceResult{
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
+#diceImage{
+    margin: 5px;
+    max-width: 190px;
+    display: inline-table;
+    border: 2px solid hsla(117, 90%, 4%, 0.776);
+    border-radius: 10px;
+    gap: 10px;
+    padding: 5px;
+    width: 10px;
+}

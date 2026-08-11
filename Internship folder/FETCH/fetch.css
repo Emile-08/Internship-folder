@@ -1,0 +1,54 @@
+*{
+    padding: 0px;
+    margin: auto;
+    background-color: hsl(208, 56%, 68%);
+    align-items: center;
+}
+.fetch{
+    padding: 170px;
+    margin: 30px;
+    text-align: center;
+    display: blocks;
+    align-items: center;
+    background-color: hsl(208, 56%, 70%);
+    gap: 10px;
+    border: 1.5px solid hsl(203, 56%, 60%);
+    border-radius: 100px;
+    width: 400px;
+}
+#pokemonName{
+    padding: 0.8rem;
+    background-color: hsl(34, 80%, 86%);
+    color: darkgrey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: oblique;
+    border: 2px solid darkgrey;
+    border-radius: 20px 0px 0px 20px;
+    text-shadow: 50px;
+    box-shadow: inset;
+}
+button{
+    padding: 0.6rem;
+    margin: 1px solid black;
+    /* border: 2px solid darkgrey; */
+    background-color: antiquewhite;
+    border: 2px darkgray;
+    border-radius:  0px 20px 20px 0px ;
+    width: 4rem;
+}
+button:hover{
+    background-color: antiquewhite;
+    color: gray;
+}
+.image{
+    background-color: antiquewhite;
+    width: 60px;
+    border: 2px solid hsl(203, 50%, 6%);
+    padding: 35px;
+    display: inline-table;
+    border-style: dashed;
+}
+.pokemonName:hover{
+    background-color: rgb(229, 196, 154);
+    color: grey
+}

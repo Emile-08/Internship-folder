@@ -1,0 +1,101 @@
+*{
+ padding: 0%;
+ margin: 0%;
+box-sizing: border-box; 
+color: rgb(60, 70, 155);
+}
+html{
+    font-size:  62.5%;
+    /*1rem = 10px*/
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: lightskyblue;
+}
+
+.main-container{
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 90%;
+}   
+
+.reviews-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;/*This is used to create two equal columns of the div */
+    max-width: 1200px;
+    gap: 5rem;
+    margin: 10rem auto;
+}
+.review-card{
+    background-color: white;
+    padding: 20px;
+    border: 1px solid darkgrey;    /*we use px for border thickness because it is a fixed value and we want to maintain the same thickness across all screen sizes*/
+    border-radius: 8px;
+}
+.review-heading{
+    font-size: 3.5rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.review-text{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.review-person{
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+@media (max-width: 62.5rem) {
+   /* .review-card{
+        padding: 15px;
+    }
+    .review-heading {
+        font-size: 3.5rem;
+        margin-bottom: 1.5rem;
+    }
+    .review-text{
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    .review-person{
+        font-size: 1.4rem;
+    }*/
+    html{
+        font-size: 50%;
+        /* 16px * 50% = 8px */
+        /* This means everything using a rem value is being scaled down to 50% of its original size ,At a certain screen size*/
+
+        .review-card{
+            padding: 5rem;
+        }
+    }
+}
+
+@media (max-width: 31.25rem) {
+    /*.reveiw-card{
+        padding: 10px;
+    }
+    .review-heading {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    .review-text{
+        font-size: 10px;
+        margin-bottom: 3px;
+    }
+    .reivew-person{
+        font-size: 11px;
+    }*/
+    html{
+        font-size: 38%;
+        /* 16px * 38% = 6px */
+        /* This means everything using a rem value is being scaled down to 40% of its original size ,At a certain screen size*/
+        .reviews-grid{   
+        grid-template-columns: 1fr ;/*This makes the divs shift to a 4 by 1 column layout when the screen size is less than 31.25rem*/
+        }
+    }
+}
