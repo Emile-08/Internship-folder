@@ -9,11 +9,16 @@
             alert("Please enter a Pokemon's name.");
             return;
         }
+        if (pokemonName === Number) {
+           alert("Please enter a valid Pokemon name.")
+        } else {
+            
+        }
         /*if(!response.ok) {
             throw new Error("Could not find data");
         } *///This code will display an error because the code will execute as the code runs and with no pokemon to work with it will display a message about the back_default not available, that is undefined properties
         const data = await response.json();
-        const pokemonSprite = data.sprites.back_default;
+        const pokemonSprite = data.sprites.front_default;
         const imgElement = document.getElementById("pokemonSprite");
 
         imgElement.src = pokemonSprite;
