@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Whitepace - Project Management</title>
+    <title>Whitepace</title>
 
     <link rel="stylesheet" href="saas.css">
 </head>
@@ -13,156 +13,678 @@
 
     <!-- ================= HEADER ================= -->
 
-    <header class="header-main">
+    <header class="header">
 
-        <!-- Logo -->
-        <div class="header">
+        <div class="container nav">
+
+            <!-- Logo -->
             <a href="#" class="logo">
                 <span class="logo-mark">⚜</span>
-                <span>whitepace</span>
+                <span>whitespace</span>
             </a>
-        </div>
 
 
-        <!-- Navigation -->
-        <nav class="navbar">
+            <!-- Mobile menu -->
+            <input type="checkbox" id="menu-toggle">
 
-            <div class="nav-links">
-
-                <a href="#products">
-                    Products <span>▾</span>
-                </a>
-
-                <a href="#solutions">
-                    Solutions <span>▾</span>
-                </a>
-
-                <a href="#resources">
-                    Resources <span>▾</span>
-                </a>
-
-                <a href="#pricing">
-                    Pricing <span>▾</span>
-                </a>
-
-            </div>
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
 
 
-            <!-- Header Buttons -->
-            <div class="header-buttons">
+            <!-- Navigation -->
+            <nav class="navigation">
 
-                <button class="btn1">
+                <a href="#products">Products <span>▶</span></a>
+
+                <a href="#solutions">Solutions <span>▶</span></a>
+
+                <a href="#resources">Resources <span>▶</span></a>
+
+                <a href="#pricing">Pricing<span>▶</span></a></a>
+
+            </nav>
+
+
+            <!-- Login and Sign Up buttons -->
+            <div class="nav-buttons">
+
+                <a href="#" class="login-btn">
                     Login
-                </button>
+                </a>
 
-                <button class="btn2">
-                    Try Whitepace Free →
-                </button>
+                <a href="#" class="signup-btn">
+                    Try whitepace Free →
+                </a>
 
             </div>
 
-        </nav>
+        </div>
 
     </header>
 
 
+    <main>
+
         <!-- ================= HERO ================= -->
-    
-    
 
         <section class="hero">
 
-            <div class="hero-grid">
+            <div class="container hero-grid">
 
-                <!-- Hero Text -->
                 <div class="hero-content">
 
+
                     <h1>
-                        Get More Done with
-                        <br>
-                        whitepace
+                        Get More Done with whitepace
                     </h1>
 
-                    <p>
-                        Project management software that enables your team
-                        to collaborate, plan, analyze and manage everyday
-                        tasks.
+                    <p class="hero-text">
+                        Project management software that helps teams
+                        organize, collaborate and get more done.
                     </p>
 
-                    <button class="btn3">
+                    <a href="#" class="btn">
                         Try Whitepace Free →
-                    </button>
+                    </a>
 
                 </div>
 
 
-                <!-- Hero Image -->
-                <div class="hero-image">
-
-                    <img src="zenitsu.jpg">
-                </div>
+                <div class="image-placeholder hero-placeholder"></div>
 
             </div>
 
         </section>
 
 
-        
-            <!-- =============PROJECT MANAGEMENT=================== -->
-         <section class="project-section">
+        <!-- ================= PROJECT MANAGEMENT ================= -->
 
-            <div class="project-content">
+        <section class="section" id="products">
 
-                <h2>
-                    Project <br>
-                        <u>Management
-                        </u>
-                </h2>
+            <div class="container split-grid">
 
-                <p>
-                    Manage your projects efficiently, organize your
-                    workflow and keep your entire team connected.
-                </p>
-
-                <button class="btn3">Get Started ➡</button>
-
-            </div>
-
-            <div class="project-box">
-                <div class="project-placeholder">
-                    <!-- <img src="frieren.jpg"> -->
-                </div>
-            </div>
-
-        </section>
-         <!-- ================= WORK TOGETHER ================= -->
-
-            <section class="work-section">
-
-                <div class="work-image">
-                    <div class="circle">
-                        ⚜
-                    </div>
-                </div>
-
-                <div class="work-content">
+                <div class="section-content">
 
                     <h2>
-                        Work Together
+                        Project Management
                     </h2>
 
                     <p>
-                        With whitepace, share your notes with your colleagues and collaborate on them<br>
-                        You can also publish your notes on the internet and share the url with others
+                        Manage your projects and tasks with a simple
+                        workspace designed to keep your team organized.
+                        Plan projects, assign tasks and track progress
+                        from one place.
                     </p>
 
-                    <button class="btn3">
-                        Try it Free →
-                    </button>
+                    <a href="#" class="btn">
+                        Get Started →
+                    </a>
 
                 </div>
 
-            </section>
+                <div class="image-placeholder"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WORK TOGETHER ================= -->
+
+        <section class="section" id="solutions">
+
+            <div class="container split-grid">
+
+                <div class="image-placeholder"></div>
+
+                <div class="section-content">
+
+                    <h2>
+                        Work together
+                    </h2>
+
+                    <p>
+                        Whether you're working remotely or from the
+                        office, Whitepace gives your team everything
+                        needed to work together efficiently.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Try it now →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EXTENSION ================= -->
+
+        <section class="section dark-section">
+
+            <div class="container split-grid">
+
+                <div class="section-content white">
+
+                    <h2>
+                        Use as Extension
+                    </h2>
+
+                    <p>
+                        Access your workspace from anywhere.
+                        Whitepace works seamlessly with the tools
+                        you already use every day.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Let's Go →
+                    </a>
+
+                </div>
+
+                <div class="image-placeholder"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CUSTOMISE ================= -->
+
+        <section class="section">
+
+            <div class="container split-grid">
+
+                <div class="image-placeholder"></div>
+
+                <div class="section-content">
+
+                    <h2>
+                        Customise it to your needs
+                    </h2>
+
+                    <p>
+                        Customize your workspace to match your workflow.
+                        Create the perfect environment for your team
+                        and projects.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Let's Go →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PRICING ================= -->
+
+        <section class="section pricing-section" id="pricing">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Choose Your Plan
+                    </h2>
+
+                    <p>
+                        Whether you're a small team or a growing company,
+                        choose the plan that works for you.
+                    </p>
+
+                </div>
+
+
+                <div class="pricing-grid">
+
+                    <!-- Free -->
+                    <article class="pricing-card">
+
+                        <h3>Free</h3>
+
+                        <div class="price">
+                            $0
+                        </div>
+
+                        <p class="price-description">
+                            For individuals getting started.
+                        </p>
+
+                        <ul>
+                            <li>✓ Access to basic features</li>
+                            <li>✓ Unlimited projects</li>
+                            <li>✓ Basic collaboration</li>
+                            <li>✓ 1 GB storage</li>
+                        </ul>
+
+                        <a href="#" class="outline-btn">
+                            Get Started
+                        </a>
+
+                    </article>
+
+
+                    <!-- Personal -->
+                    <article class="pricing-card popular">
+
+                        <div class="popular-label">
+                            POPULAR
+                        </div>
+
+                        <h3>Personal</h3>
+
+                        <div class="price">
+                            $11.99
+                        </div>
+
+                        <p class="price-description">
+                            For individuals and small teams.
+                        </p>
+
+                        <ul>
+                            <li>✓ Everything in Free</li>
+                            <li>✓ Advanced collaboration</li>
+                            <li>✓ Unlimited storage</li>
+                            <li>✓ Priority support</li>
+                            <li>✓ Team management</li>
+                        </ul>
+
+                        <a href="#" class="btn">
+                            Get Started
+                        </a>
+
+                    </article>
+
+
+                    <!-- Organization -->
+                    <article class="pricing-card">
+
+                        <h3>Organization</h3>
+
+                        <div class="price">
+                            $49.99
+                        </div>
+
+                        <p class="price-description">
+                            For growing organizations.
+                        </p>
+
+                        <ul>
+                            <li>✓ Everything in Personal</li>
+                            <li>✓ Enterprise controls</li>
+                            <li>✓ Advanced security</li>
+                            <li>✓ Dedicated support</li>
+                        </ul>
+
+                        <a href="#" class="outline-btn">
+                            Get Started
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="dark-section cta-section">
+
+            <div class="container cta-content">
+
+                <h2>
+                    Your work, everywhere you are
+                </h2>
+
+                <p>
+                    Keep your work organized and accessible from
+                    anywhere, on any device.
+                </p>
+
+                <a href="#" class="btn">
+                    Try Whitepace →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DATA ================= -->
+
+        <section class="section">
+
+            <div class="container split-grid">
+
+                <div class="section-content">
+
+                    <h2>
+                        100% your data
+                    </h2>
+
+                    <p>
+                        Your data belongs to you. Keep complete control
+                        over your information while your team works
+                        together securely.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Read More →
+                    </a>
+
+                </div>
+
+                <div class="image-placeholder"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SPONSORS ================= -->
+
+        <section class="section sponsors-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Our sponsors
+                    </h2>
+
+                </div>
+
+                <div class="sponsors">
+
+                    <div class="sponsor">Apple</div>
+
+                    <div class="sponsor">Microsoft</div>
+
+                    <div class="sponsor">Slack</div>
+
+                    <div class="sponsor">Google</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= APPS ================= -->
+
+        <section class="section dark-section">
+
+            <div class="container split-grid">
+
+                <div class="image-placeholder"></div>
+
+                <div class="section-content white">
+
+                    <h2>
+                        Work with your favorite apps using whitepace
+                    </h2>
+
+                    <p>
+                        Connect Whitepace with the tools your team
+                        already knows and loves.
+                    </p>
+
+                    <a href="#" class="btn">
+                        Read More →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TESTIMONIALS ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>
+                        What Our Clients Say
+                    </h2>
+
+                </div>
+
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial">
+
+                        <div class="quote">"</div>
+
+                        <p>
+                            Whitepace has completely changed how
+                            our team manages projects. Everything
+                            is easier to organize.
+                        </p>
+
+                        <div class="person">
+
+                            <div class="avatar">
+                                JD
+                            </div>
+
+                            <div>
+                                <strong>John Doe</strong>
+
+                                <small>
+                                    Project Manager
+                                </small>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial blue-card">
+
+                        <div class="quote">"</div>
+
+                        <p>
+                            An incredibly simple workspace that
+                            makes collaboration much easier.
+                        </p>
+
+                        <div class="person">
+
+                            <div class="avatar">
+                                SM
+                            </div>
+
+                            <div>
+                                <strong>Sarah Miller</strong>
+
+                                <small>
+                                    Product Designer
+                                </small>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial blue-card">
+
+                        <div class="quote">"</div>
+
+                        <p>
+                            Our team is more productive because
+                            everyone knows exactly what needs to
+                            be done.
+                        </p>
+
+                        <div class="person">
+
+                            <div class="avatar">
+                                MK
+                            </div>
+
+                            <div>
+                                <strong>Michael King</strong>
+
+                                <small>
+                                    Team Lead
+                                </small>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FINAL CTA ================= -->
+
+        <section class="final-cta dark-section">
+
+            <div class="container final-content">
+
+                <h2>
+                    Try Whitepace today
+                </h2>
+
+                <p>
+                    Get started today and bring your team's
+                    productivity to the next level.
+                </p>
+
+                <a href="#" class="btn">
+                    Try Whitepace Free →
+                </a>
+
+                <div class="platforms">
+                    Windows &nbsp; | &nbsp;
+                    Mac &nbsp; | &nbsp;
+                    Android
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    <span class="logo-mark">W</span>
+                    <span>whitespace</span>
+                </a>
+
+                <p>
+                    Whitepace is the simple workspace for
+                    teams that want to get more done.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Product</h4>
+
+                <a href="#">Overview</a>
+                <a href="#">Pricing</a>
+                <a href="#">Security</a>
+                <a href="#">Features</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Resources</h4>
+
+                <a href="#">Help Center</a>
+                <a href="#">Blog</a>
+                <a href="#">Tutorials</a>
+                <a href="#">Community</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Company</h4>
+
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+                <a href="#">Partners</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Try Today</h4>
+
+                <p>
+                    Start working smarter today.
+                </p>
+
+                <a href="#" class="btn">
+                    Get Started →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom container">
+
+            <p>
+                © 2026 Whitepace. All rights reserved.
+            </p>
+
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Cookies</a>
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>

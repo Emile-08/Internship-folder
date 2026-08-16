@@ -3,7 +3,7 @@
  async function fetchData() {   //tomake the function use the keyword AWAIT
     try{
         const pokemonName = document.getElementById("pokemonName").value.toLowerCase();
-        const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${pokemonName}`);
+        const response = await fetch(`https://pokeapi.co/aki/v2/pokemon/${pokemonName}`);
 
         if( pokemonName === ""){//This code means if when you lunch the program, the input box is empty display the message below in a pop-up menu.
             alert("Please enter a Pokemon's name.");

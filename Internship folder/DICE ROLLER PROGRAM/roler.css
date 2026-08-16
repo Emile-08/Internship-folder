@@ -18,21 +18,22 @@ label{
     font-weight: bold;
 }
 button{
-    font-size: 1.1rem;
+    font-size: 0.6rem;
     padding: 10px 15px;
     border-radius: 10px;
+    border: none;
     background-color: hsl(282, 39%, 34%);
     color: darkgray;
     font-weight: bold;
     cursor: pointer;
 }
 button:hover{
-    background-color: hsla(282, 100%, 50%, 0.71);
+    background-color: hsl(282, 39%, 34%);
     color: rgb(37, 36, 36);
 }
 button:active{ /*this is the active state of the button when it is clicked */
-    background-color: hsl(115, 70%, 41%);
-    color: darkseagreen;                                        
+    background-color: hsl(267, 60%, 34%);
+    color: rgb(126, 120, 129);                                        
 }
 input{
     font-size: 2rem;
