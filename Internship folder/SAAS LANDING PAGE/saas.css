@@ -113,24 +113,20 @@ a {
 }
 
 .navigation a:hover {
-    color: var(--yellow);
+    color: var(--yellow);/*retrieves the value and uses it*/
 }
 
 .navigation span {
     margin-left: 4px;
 }
 
-
-/* =====================================================
-   LOGIN & SIGN UP BUTTONS
-===================================================== */
+/* =============LOGIN & SIGN UP BUTTONS============= */
 
 .nav-buttons {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
 
 /* LOGIN */
 
@@ -151,7 +147,7 @@ a {
 .login-btn:hover {
     background: white;
     border-color: white;
-    color: var(--blue);
+    color: var(--blue);/*Changes the text color to whatever value you assigned to --blue*/
 }
 
 
@@ -205,58 +201,48 @@ a {
     color: white;
 }
 
-
 /* -----------------------------------------------------
    LARGE CIRCULAR SVG LINES
 ----------------------------------------------------- */
 
-.hero::before {
-    content: "";
-    position: absolute;
-
+.hero::before {/*creates a virtual element before the content inside .hero*/
+    content: "";/*is required inside the code for ::before to appear*/
+    position: absolute;/*210- 214 creates a 780 x 780 px pseudo-area and positions it left and top*/
     width: 780px;
     height: 780px;
-
     left: -330px;
-    top: -260px;
-
-    z-index: 0;
-    pointer-events: none;
-
+    top: -250px;
+    z-index: 0;/*stacks in the normal layer*/
+    pointer-events: none;/*Prevents the svg circles from interfering with the mouse clicks*/
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 780 780'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.4' stroke-opacity='.13'%3E%3Ccircle cx='390' cy='390' r='245'/%3E%3Ccircle cx='390' cy='390' r='285'/%3E%3Ccircle cx='390' cy='390' r='325'/%3E%3Ccircle cx='390' cy='390' r='365'/%3E%3Ccircle cx='390' cy='390' r='405'/%3E%3C/g%3E%3C/svg%3E");
-
-    background-repeat: no-repeat;
-    background-size: contain;
+    /*contains an svg drawing inside the css*/
+    /*stroke-opacity causes the circles to be white but transparent*/
+    background-repeat: no-repeat;/*prevents the svg from repeating across the page multiple times*/
+    background-size: contain;/*ensures the svg fits in the 780 x 780 px pseudo-element*/
 }
-
 
 /* -----------------------------------------------------
    RIGHT SIDE CURVED SVG LINES
 ----------------------------------------------------- */
 
-.hero::after {
+.hero::after {/*creates a virtual element after the content in .hero*/
     content: "";
     position: absolute;
-
     width: 650px;
     height: 420px;
-
     right: -250px;
     bottom: -180px;
-
     z-index: 0;
     pointer-events: none;
-
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 650 420'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.3' stroke-opacity='.12'%3E%3Cpath d='M20 410 C100 70 550 70 630 410'/%3E%3Cpath d='M55 410 C130 105 520 105 595 410'/%3E%3Cpath d='M90 410 C160 140 490 140 560 410'/%3E%3Cpath d='M125 410 C190 175 460 175 525 410'/%3E%3C/g%3E%3C/svg%3E");
-
     background-repeat: no-repeat;
     background-size: contain;
 }
 
 
-/* Keep hero content above SVG */
+/* Keeps the hero content above the SVG */
 
-.hero > *,
+.hero > *,/*select every element that is a child of  .hero*/
 .hero-grid,
 .hero-content {
     position: relative;
