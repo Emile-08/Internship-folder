@@ -1,0 +1,56 @@
+import "./App.css";
+
+import Header from "./Components/Header";
+import Hero from "./Components/Hero";
+import ProjectManagement from "./Components/ProjectManagement";
+import WorkTogether from "./Components/WorkTogether";
+import Extensions from "./Components/extensions";
+import Customize from "./Components/customise";
+import Pricing from "./Components/Pricing";
+import CTA from "./Components/CTA";
+import Data from "./Components/Data";
+import Sponsors from "./Components/Sponsors";
+import Apps from "./Components/apps";
+import Testimonials from "./Components/testimonials";
+import FinalCTA from "./Components/FinalCTA";
+import Footer from "./Components/footer";
+
+
+
+function App() {
+    return (
+        <>
+        
+            <Header />
+          <main>
+            <Hero />
+
+            <ProjectManagement />
+            
+            <WorkTogether />
+
+            <Extensions />
+
+            <Customize />
+
+            <Pricing />
+
+            <CTA />
+            
+            <Data />
+
+            <Sponsors />
+
+            <Apps />
+
+            <Testimonials />
+
+            <FinalCTA />
+            </main>
+            <Footer />
+            
+        </>
+    );
+}
+
+export default App;
