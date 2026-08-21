@@ -37,7 +37,7 @@ a {
     --white: #ffffff;/*text background color*/
     --muted: #657180; /*color for less important text*/
     --border: #e1e5ea;/*color for borders*/
-    --container: 1180px;/*maximuim width of the content*/
+    --container: 1190px;/*maximuim width of the content*/
 }
 
 
@@ -65,15 +65,15 @@ a {
     background-color: var(--blue);
     align-content: center;
     display: flex;
-    padding: 10px 16px 20px;
-    gap: 10px;
+    padding: 10px 16px none;
+    gap: 8px;
 }
 
 .container-nav {
     min-height: 80px;
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 20px;
 }
 
 
@@ -118,7 +118,7 @@ a {
     font-size: 13px;
     color: white;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    gap: 10px;
+    /* gap: 5px; */
     margin-right: 50px;
 }
 
@@ -207,7 +207,7 @@ a {
     position: relative;
     overflow: hidden;
     min-height: 620px;
-    padding: 150px 0 100px;
+    padding: 110px 0 100px;
     background: var(--blue);
     color: white;
 }
@@ -816,10 +816,6 @@ a {
    FOOTER
 ===================================================== */
 
-/* =====================================================
-   FOOTER
-===================================================== */
-
 .footer {
     width: 100%;
     background: #043873;
@@ -1102,36 +1098,6 @@ a {
 }
 
 
-/* =====================================================
-   TABLET
-===================================================== */
-
-@media (max-width: 900px) {
-
-    .footer-grid {
-        flex-wrap: wrap;
-
-        justify-content: center;
-
-        align-items: flex-start;
-
-        gap: 40px;
-    }
-
-    .footer-brand {
-        flex: 1 1 100%;
-
-        max-width: 250px;
-    }
-
-    .footer-column {
-        flex: 0 1 150px;
-    }
-
-    .footer-cta {
-        flex: 0 1 180px;
-    }
-}
 
 /* =====================================================
    DESKTOP SCREEN
@@ -1158,98 +1124,6 @@ a {
 
 @media (max-width: 900px) {
 
-    .footer-container {
-        grid-template-columns: 1.5fr 1fr 1fr;
-
-        row-gap: 40px;
-    }
-
-    .footer-brand {
-        grid-column: span 1;
-    }
-
-    .footer-cta {
-        grid-column: span 1;
-    }
-
-}
-
-
-/* =====================================================
-   MOBILE
-===================================================== */
-
-@media (max-width: 650px) {
-
-    .footer {
-        padding: 50px 25px 20px;
-    }
-
-    .footer-container {
-        padding: 0;
-
-        grid-template-columns: 1fr 1fr;
-
-        column-gap: 35px;
-
-        row-gap: 40px;
-    }
-
-    .footer-brand {
-        grid-column: 1 / -1;
-
-        max-width: 260px;
-    }
-
-    .footer-cta {
-        grid-column: 1 / -1;
-    }
-
-    .footer-bottom {
-        padding-left: 0;
-        padding-right: 0;
-
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 20px;
-    }
-
-}
-
-
-/* =====================================================
-   SMALL MOBILE
-===================================================== */
-
-@media (max-width: 400px) {
-
-    .footer-container {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-brand,
-    .footer-cta {
-        grid-column: auto;
-    }
-
-    .footer-bottom-left {
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 12px;
-    }
-
-}
-
-/* =====================================================
-   TABLET
-===================================================== */
-
-@media (max-width: 1100px) {
-
     .container {
         width: min(100% - 50px, 920px);
     }
@@ -1265,15 +1139,65 @@ a {
     .split-grid {
         gap: 50px;
     }
-
+     /* Footer main container */
     .footer-grid {
-        grid-template-columns: 1.5fr 1fr 1fr 1fr;
+        max-width: 100%;
+        padding: 0 30px;
+        gap: 30px;
+        align-items: flex-start;
     }
-
-    .footer-grid .footer-column:last-child {
-        grid-column: span 4;
+    /* Footer brand */
+    .footer-brand {
+        flex: 1.4;
+        max-width: 220px;
     }
-
+    .footer-brand p {
+        max-width: 200px;
+        font-size: 11px;
+    }
+    /* Footer columns */
+    .footer-column {
+        flex: 1;
+        min-width: 90px;
+        gap: 8px;
+    }
+    .footer-column h4 {
+        font-size: 12px;
+    }
+    .footer-column a {
+        font-size: 10px;
+    }
+    /* Footer CTA */
+    .footer-cta {
+        flex: 1;
+        max-width: 170px;
+    }
+    .footer-cta h4 {
+        font-size: 15px;
+    }
+    .footer-cta p {
+        max-width: 170px;
+        font-size: 10px;
+    }
+    .footer-cta .btn {
+        padding: 9px 15px;
+        font-size: 10px;
+    }
+    /* Footer bottom */
+    .footer-bottom {
+        max-width: 100%;
+        padding: 18px 30px 0;
+        margin-top: 35px;
+    }
+    .footer-bottom > div {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .footer-bottom a,
+    .footer-bottom p {
+        font-size: 9px;
+    }
+}
     /* Scale decorative SVGs */
 
     .hero::before {
@@ -1288,7 +1212,6 @@ a {
         height: 330px;
         right: -200px;
     }
-}
 
 
 /* =====================================================
@@ -1301,39 +1224,28 @@ a {
         width: min(100% - 40px, 760px);
     }
 
-
     .navigation,
     .nav-buttons {
         display: none;
     }
-
-
     /* Static hamburger */
-
     .menu-button {
         margin-left: auto;
-
         display: flex;
-
         width: 38px;
         height: 38px;
-
         flex-direction: column;
         justify-content: center;
         align-items: center;
-
         gap: 5px;
-
         cursor: pointer;
-
         border-radius: 5px;
-
         background: rgba(255,255,255,.08);
     }
 
     .menu-button span {
         width: 20px;
-        height: 2px;
+        height: 3px;
 
         background: white;
     }
@@ -1359,7 +1271,7 @@ a {
 
         border-radius: 10px;
 
-        background: #063b7a;
+        background: #0d3f7d;
     }
 
     #menu-toggle:checked ~ .navigation a {
@@ -1497,6 +1409,145 @@ a {
     }
 }
 
+/* =====================================================
+   RESPONSIVE FOOTER - 730px
+===================================================== */
+
+@media (max-width: 730px) {
+
+    /* Footer main container */
+    .footer-grid {
+        width: 100%;
+        padding: 0 25px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        justify-content: space-between;
+        align-items: flex-start;
+
+        gap: 35px 25px;
+    }
+
+
+    /* Footer brand */
+    .footer-brand {
+        flex: 1 1 100%;
+        max-width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-brand .logo {
+        justify-content: center;
+    }
+
+    .footer-brand p {
+        max-width: 400px;
+        font-size: 11px;
+    }
+
+
+    /* Footer columns */
+    .footer-column {
+        flex: 1 1 25%;
+
+        min-width: 120px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        text-align: center;
+
+        gap: 8px;
+    }
+
+    .footer-column h4 {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+
+    .footer-column a {
+        font-size: 10px;
+    }
+
+
+    /* Footer CTA */
+    .footer-cta {
+        flex: 1 1 100%;
+        max-width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-cta h4 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .footer-cta p {
+        max-width: 350px;
+        font-size: 10px;
+        margin-bottom: 15px;
+    }
+
+    .footer-cta .btn {
+        padding: 10px 18px;
+        font-size: 11px;
+    }
+
+
+    /* Footer bottom */
+    .footer-bottom {
+        width: 100%;
+        padding: 18px 25px 0;
+
+        margin-top: 35px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+
+    /* Bottom links */
+    .footer-bottom > div {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    .footer-bottom a,
+    .footer-bottom p {
+        font-size: 9px;
+        text-align: center;
+    }
+
+
+    /* Social links */
+    .social-links {
+        justify-content: center;
+    }
+
+}
 
 /* =====================================================
    MOBILE
@@ -1777,7 +1828,7 @@ a {
    VERY SMALL PHONES
 ===================================================== */
 
-@media (max-width: 320px) {
+@media (max-width: 345px) {
 
     .hero h1 {
         font-size: 32px;

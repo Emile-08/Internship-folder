@@ -1,4 +1,5 @@
 import "./App.css";
+import  { Routes, Route } from 'react-router-dom'
 
 import Header from "./Components/Header";
 import Hero from "./Components/Hero";
@@ -18,39 +19,59 @@ import Footer from "./Components/footer";
 
 
 function App() {
-    return (
+  return (
         <>
         
-            <Header />
-          <main>
-            <Hero />
+          <Header />
+            <main>
+              <Hero />
 
-            <ProjectManagement />
+              <ProjectManagement />
             
-            <WorkTogether />
+              <WorkTogether />
 
-            <Extensions />
+              <Extensions />
 
-            <Customize />
+              <Customize />
 
-            <Pricing />
+              <Pricing />
 
-            <CTA />
+              <CTA />
             
-            <Data />
+              <Data />
 
-            <Sponsors />
+              <Sponsors />
 
-            <Apps />
+              <Apps />
 
-            <Testimonials />
+              <Testimonials />
 
-            <FinalCTA />
+              <FinalCTA />
             </main>
-            <Footer />
+              <Footer />
             
-        </>
-    );
-}
+)
+{/* <BrowserRouter>
 
+    <Header />
+
+    <Routes>
+
+        <Route path="/" element={<Hero />} />
+
+        <Route path="/products" element={<ProjectManagement />} />
+
+        <Route path="/solutions" element={<WorkTogether />} />
+
+        <Route path="/resources" element={<Customize />} />
+
+        <Route path="/pricing" element={<Pricing />} />
+
+    </Routes>
+
+</BrowserRouter>     */}
+</>
+);
+
+}
 export default App;
